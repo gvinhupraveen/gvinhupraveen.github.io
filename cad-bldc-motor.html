@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BLDC Motor – 3D CAD Modelling &amp; Assembly Design | G. Vinhu Pprawin</title>
+<meta name="description" content="Outrunner BLDC motor modelled part by part and assembled in SOLIDWORKS: exploded view, half-section, technical views and design notes.">
+<meta property="og:title" content="BLDC Motor – 3D CAD Modelling &amp; Assembly Design">
+<meta property="og:description" content="Outrunner BLDC motor modelled part by part and assembled in SOLIDWORKS: exploded view, half-section, technical views and design notes.">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://gvinhupraveen.github.io/cad/bldc/og.jpg">
+<meta name="theme-color" content="#000000">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚙️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,300..600;1,6..72,300..500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="bar">
+  <div class="container">
+    <nav class="menu" aria-label="Main">
+      <div class="pages">
+        <a href="index.html">Home</a>
+        <a href="projects.html">Projects</a>
+        <a href="cad-models.html" aria-current="page">CAD Models</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="Vinhu_Pprawin_Resume.pdf" download download="Vinhu_Pprawin_Resume.pdf">Resume</a>
+      </div>
+      <div class="icons">
+        <a href="https://www.instagram.com/praveeen._._/" aria-label="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 3.9 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7 1.2.1 1.6.1 4.9.1s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a>
+        <a href="https://www.linkedin.com/in/contactvinhu/" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4v11H3zM9.5 9.75h3.8v1.5h.05c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.78 2.65 4.78 6.1v6.2h-4v-5.5c0-1.31-.02-3-1.83-3-1.83 0-2.11 1.43-2.11 2.9v5.6h-4z"/></svg></a>
+        <a href="mailto:vinhupraveen@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5h20v14H2zm2 2v.4l8 5.2 8-5.2V7zm16 2.8-8 5.2-8-5.2V17h16z"/></svg></a>
+      </div>
+    </nav>
+  </div>
+</header>
+<div id="main"></div>
+<main>
+
+<section class="cad-hero" aria-labelledby="title">
+  <div class="inner hero-grid">
+    <div class="hero-text">
+      <p class="crumbs"><a href="cad-models.html">CAD Models</a><span>/</span>BLDC Motor</p>
+      <p class="eyebrow">SOLIDWORKS 2026 · Part modelling · Assembly design</p>
+      <h1 id="title">BLDC Motor – 3D CAD Modelling &amp; Assembly Design</h1>
+      <p class="lead">An outrunner brushless DC motor, modelled part by part and assembled in SOLIDWORKS: stator base, 10-tooth wound stator, magnet-lined rotor bell, shaft, circlip and a six-blade propeller.</p>
+      <p class="jump"><a href="#exploded">Exploded view</a><a href="#section">Section</a><a href="#views">Technical views</a><a href="#review">Design review</a></p>
+    </div>
+    <figure class="stage"><img src="cad/bldc/hero_m-1000.jpg" srcset="cad/bldc/hero_m-700.jpg 700w, cad/bldc/hero_m-1000.jpg 1000w" sizes="(max-width: 1000px) 92vw, 640px" width="1000" height="1021" alt="Studio render of the assembled BLDC motor standing on its base, with the six-blade propeller on top and the copper windings visible through the bell windows" loading="eager" decoding="async" fetchpriority="high"></figure>
+  </div>
+  <div class="inner">
+    <dl class="cad-facts">
+      <div><dt>Ø41.8 × 25.9 mm</dt><dd>Motor body, measured on the model</dd></div>
+      <div><dt>6 parts · 10 mates</dt><dd>Each part in its own file, all located on one shaft axis</dd></div>
+      <div><dt>10-tooth stator</dt><dd>Swept and patterned copper windings on bobbins</dd></div>
+      <div><dt>3 view types</dt><dd>Half-section, orthographic and exploded views</dd></div>
+    </dl>
+  </div>
+</section>
+
+<div class="cad-body">
+  <div class="meta">
+    <div><b>Type</b>CAD modelling project, December 2026</div>
+    <div><b>Software</b>SOLIDWORKS 2026</div>
+    <div><b>My work</b>Part modelling and assembly design</div>
+    <div><b>Images</b>Technical views captured in SOLIDWORKS; studio renders made in Blender from the SOLIDWORKS glTF export</div>
+  </div>
+
+  <section class="cad-sec" id="overview">
+    <header>
+      <p class="eyebrow">01 · Overview</p>
+      <h2>What the model is</h2>
+    </header>
+    <div class="lede-2">
+      <p>This is a mechanical CAD model of an outrunner BLDC motor, the layout used on small UAV propulsion motors: the wound stator is fixed at the centre, and a bell lined with permanent magnets turns around it. Every component is modelled as its own part and brought together in one assembly with a consistent mate scheme.</p>
+      <p>The model covers the CAD work a compact, tightly packed product needs: thin-walled revolved parts, patterned features, a swept winding and a surface-modelled propeller blade, all located on a single shaft axis. It is a mechanical layout model, not an electromagnetic design; the gaps against a working motor are listed in the <a href="#review">design review</a> at the end.</p>
+    </div>
+  </section>
+
+  <section class="cad-sec" id="exploded">
+    <header>
+      <p class="eyebrow">02 · Assembly at a glance</p>
+      <h2>Exploded view</h2>
+      <p>The six parts pulled apart along the shaft axis, in the order they stack. The numbers match the parts list.</p>
+    </header>
+    <figure>
+      <div class="scroll-x"><div class="annot plate"><img src="cad/bldc/exploded-2400.jpg" srcset="cad/bldc/exploded-1400.jpg 1400w, cad/bldc/exploded-2400.jpg 2400w" sizes="(max-width: 700px) 720px, (max-width: 1180px) 92vw, 1100px" width="2400" height="1161" alt="Exploded view along the shaft axis: circlip, stator base, wound stator, rotor bell, shaft and propeller" loading="lazy" decoding="async"><svg viewBox="0 0 2626 1270" aria-hidden="true" preserveAspectRatio="none"><path class="ldr" d="M125 153 L125 458"/><circle cx="125" cy="458" r="7" class="ball"/><circle cx="125" cy="108" r="45" class="ball"/><text x="125" y="108" class="num" font-size="47">1</text><path class="ldr" d="M517 153 L517 238"/><circle cx="517" cy="238" r="7" class="ball"/><circle cx="517" cy="108" r="45" class="ball"/><text x="517" y="108" class="num" font-size="47">2</text><path class="ldr" d="M899 153 L899 333"/><circle cx="899" cy="333" r="7" class="ball"/><circle cx="899" cy="108" r="45" class="ball"/><text x="899" y="108" class="num" font-size="47">3</text><path class="ldr" d="M1266 153 L1266 336"/><circle cx="1266" cy="336" r="7" class="ball"/><circle cx="1266" cy="108" r="45" class="ball"/><text x="1266" y="108" class="num" font-size="47">4</text><path class="ldr" d="M1816 153 L1816 708"/><circle cx="1816" cy="708" r="7" class="ball"/><circle cx="1816" cy="108" r="45" class="ball"/><text x="1816" y="108" class="num" font-size="47">5</text><path class="ldr" d="M2446 153 L2446 516"/><circle cx="2446" cy="516" r="7" class="ball"/><circle cx="2446" cy="108" r="45" class="ball"/><text x="2446" y="108" class="num" font-size="47">6</text></svg></div></div>
+      <p class="swipe-hint">Swipe sideways to see the whole assembly.</p>
+    </figure>
+    <figure><video class="autoplay" src="cad/bldc/assembly.mp4" poster="cad/bldc/assembly-poster.jpg" muted loop playsinline controls preload="metadata" aria-label="Animation of the six parts moving from the exploded layout into the assembled position and back"></video><figcaption>Assembly sequence: the base stays fixed while the stator, bell, shaft, circlip and propeller move into place. Animated from the model geometry.</figcaption></figure>
+    <div class="scroll">
+    <table class="bom">
+      <thead><tr><th>No.</th><th>Part</th><th class="hide-sm">SOLIDWORKS file</th><th>Role in the assembly</th></tr></thead>
+      <tbody>
+        <tr><td><span class="n">1</span></td><td>Circlip</td><td class="hide-sm mono">Circlip.SLDPRT</td><td>Sits in a groove at the rear of the shaft, against the base, to hold the shaft axially.</td></tr>
+        <tr><td><span class="n">2</span></td><td>Stator base</td><td class="hide-sm mono">Stator.SLDPRT</td><td>Fixed part of the assembly. Its central hub carries the wound stator and the shaft bore.</td></tr>
+        <tr><td><span class="n">3</span></td><td>Wound stator</td><td class="hide-sm mono">coil.SLDPRT</td><td>10-tooth core with a bobbin and copper winding on every tooth, seated on the base hub.</td></tr>
+        <tr><td><span class="n">4</span></td><td>Rotor bell</td><td class="hide-sm mono">Bell.SLDPRT</td><td>The rotating outer can: ten magnet blocks on its inner wall and a six-spoke front face.</td></tr>
+        <tr><td><span class="n">5</span></td><td>Shaft</td><td class="hide-sm mono">4.Axle.SLDPRT</td><td>Ø4 mm shaft running through the base hub and the bell hub.</td></tr>
+        <tr><td><span class="n">6</span></td><td>Propeller</td><td class="hide-sm mono">Part1.SLDPRT</td><td>Six-blade propeller with a spinner, on the front end of the shaft.</td></tr>
+      </tbody>
+    </table>
+    </div>
+  </section>
+
+  <section class="cad-sec" id="components">
+    <header>
+      <p class="eyebrow">03 · Components</p>
+      <h2>How each part is built</h2>
+      <p>Feature names are as they appear in the SOLIDWORKS FeatureManager tree. Dimensions were measured on the model.</p>
+    </header>
+    <div class="parts">
+      <article class="part">
+        <div class="plate"><img src="cad/bldc/part_circlip-922.jpg" srcset="cad/bldc/part_circlip-600.jpg 600w, cad/bldc/part_circlip-922.jpg 922w" sizes="(max-width: 760px) 92vw, 540px" width="922" height="692" alt="Render of the circlip" loading="lazy" decoding="async"></div>
+        <div class="txt">
+          <h3><span class="n">1</span>Circlip</h3>
+          <p class="file">Circlip.SLDPRT</p>
+          <p>A split retaining ring, Ø3.0 mm inside and Ø5.0 mm outside, 0.2 mm thick. It seats in the shaft groove and bears on the rear face of the stator base.</p>
+        </div>
+      </article>
+      <article class="part">
+        <div class="plate"><img src="cad/bldc/part_base-949.jpg" srcset="cad/bldc/part_base-600.jpg 600w, cad/bldc/part_base-949.jpg 949w" sizes="(max-width: 760px) 92vw, 540px" width="949" height="712" alt="Render of the stator base from the rear, showing the windows in the rear face and outer ring" loading="lazy" decoding="async"></div>
+        <div class="txt">
+          <h3><span class="n">2</span>Stator base</h3>
+          <p class="file">Stator.SLDPRT</p>
+          <p>A revolved body with a Ø41.8 mm outer ring and a central hub that carries the wound stator and the shaft bore. Cut-extruded windows open the rear face and the outer ring.</p>
+          <ul class="chips"><li>Revolve1</li><li>Fillet1</li><li>Cut-Extrude1</li><li>Cut-Extrude2</li></ul>
+        </div>
+      </article>
+      <article class="part">
+        <div class="plate"><img src="cad/bldc/part_coil-1000.jpg" srcset="cad/bldc/part_coil-600.jpg 600w, cad/bldc/part_coil-1000.jpg 1000w" sizes="(max-width: 760px) 92vw, 540px" width="1000" height="750" alt="Render of the wound stator: ten teeth with green bobbins and copper windings" loading="lazy" decoding="async"></div>
+        <div class="txt">
+          <h3><span class="n">3</span>Wound stator</h3>
+          <p class="file">coil.SLDPRT</p>
+          <p>One part holding the core, the bobbins and the windings. The 10-tooth core is a single extrusion and one bobbin is added on a tooth. A single wire turn is swept, linear-patterned into a full coil along the tooth, then circular-patterned with its bobbin onto all ten teeth. Ø36.0 mm over the tooth tips, Ø14.0 mm bore, 8.0 mm stack.</p>
+          <ul class="chips"><li>Boss-Extrude1 · core</li><li>Boss-Extrude2 · bobbin</li><li>Sweep1 · wire turn</li><li>LPattern2 · coil</li><li>CirPattern2 · ×10</li></ul>
+        </div>
+      </article>
+      <article class="part">
+        <div class="plate"><img src="cad/bldc/part_bell-1000.jpg" srcset="cad/bldc/part_bell-600.jpg 600w, cad/bldc/part_bell-1000.jpg 1000w" sizes="(max-width: 760px) 92vw, 540px" width="1000" height="750" alt="Render of the rotor bell with its six-spoke front face and four-hole hub" loading="lazy" decoding="async"></div>
+        <div class="txt">
+          <h3><span class="n">4</span>Rotor bell</h3>
+          <p class="file">Bell.SLDPRT</p>
+          <p>A revolved can, Ø41.8 mm with a 1.0 mm wall and 18.5 mm long. One spoke window is cut and patterned to six. One 8.0 mm magnet block is extruded on the inner wall and patterned to ten. The hub carries a four-hole pattern and a centre bore.</p>
+          <ul class="chips"><li>Revolve1</li><li>Cut-Extrude1 + CirPattern1 · ×6 windows</li><li>Boss-Extrude1 + CirPattern2 · ×10 magnets</li><li>Cut-Extrude2 · 4 holes</li><li>Cut-Extrude3 · bore</li><li>Cut-Revolve1</li></ul>
+        </div>
+      </article>
+      <article class="part">
+        <div class="plate"><img src="cad/bldc/part_axle-1000.jpg" srcset="cad/bldc/part_axle-600.jpg 600w, cad/bldc/part_axle-1000.jpg 1000w" sizes="(max-width: 760px) 92vw, 540px" width="1000" height="749" alt="Render of the Ø4 mm shaft" loading="lazy" decoding="async"></div>
+        <div class="txt">
+          <h3><span class="n">5</span>Shaft</h3>
+          <p class="file">4.Axle.SLDPRT</p>
+          <p>Ø4.0 × 42.0 mm. A revolved cut forms the circlip groove near the rear end, and a short flat is cut at the front end, where the propeller sits.</p>
+          <ul class="chips"><li>Boss-Extrude1</li><li>Cut-Revolve1 · groove</li><li>Cut-Extrude1 · flat</li></ul>
+        </div>
+      </article>
+      <article class="part">
+        <div class="plate"><img src="cad/bldc/part_prop-966.jpg" srcset="cad/bldc/part_prop-600.jpg 600w, cad/bldc/part_prop-966.jpg 966w" sizes="(max-width: 760px) 92vw, 540px" width="966" height="725" alt="Render of the six-blade propeller with its spinner" loading="lazy" decoding="async"></div>
+        <div class="txt">
+          <h3><span class="n">6</span>Propeller</h3>
+          <p class="file">Part1.SLDPRT</p>
+          <p>Ø40.0 mm with six blades. The blade is a surface feature thickened into a solid, then filleted and circular-patterned to six; the spinner is a revolved feature on the hub.</p>
+          <ul class="chips"><li>Boss-Extrude1 · hub</li><li>Plane1, Plane2</li><li>Surface-Fill1</li><li>Thicken1</li><li>CirPattern7 · ×6</li><li>Revolve1 · spinner</li></ul>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="cad-sec" id="section">
+    <header>
+      <p class="eyebrow">04 · Internal architecture</p>
+      <h2>Half-section through the shaft axis</h2>
+    </header>
+    <div class="split">
+      <figure class="plate"><img src="cad/bldc/sw_section_iso-1203.jpg" srcset="cad/bldc/sw_section_iso-900.jpg 900w, cad/bldc/sw_section_iso-1203.jpg 1203w" sizes="(max-width: 900px) 92vw, 560px" width="1203" height="1227" alt="SOLIDWORKS half-section of the motor through the shaft axis, showing the shaft, stator base hub, wound stator, magnets and bell" loading="lazy" decoding="async"></figure>
+      <div>
+        <p>A section view taken in SOLIDWORKS on a plane through the shaft axis shows how the parts stack:</p>
+        <ul>
+          <li>The <b>shaft</b> runs through the base hub and the bell hub, with the circlip closing the stack at the rear.</li>
+          <li>The <b>wound stator</b> sits on the base hub, so the base carries all the stationary parts.</li>
+          <li>The <b>magnet blocks</b> line the inside of the bell and surround the tooth tips. The smallest radial gap between a tooth tip and a magnet face is about 0.6 mm in this model.</li>
+          <li>The <b>windings</b> stay inside the tooth-tip diameter (largest winding radius 17.0 mm against 18.0 mm at the tips), so the rotor clears the copper.</li>
+        </ul>
+        <p class="cap">Captured in SOLIDWORKS 2026 with Section View, colours as modelled.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cad-sec" id="assembly">
+    <header>
+      <p class="eyebrow">05 · Assembly design</p>
+      <h2>Mate scheme</h2>
+      <p>The stator base is the fixed component. Every other part is located by a concentric mate to the shaft axis and a coincident mate that sets its axial position: five pairs, ten mates in total.</p>
+    </header>
+    <div class="scroll">
+    <table class="bom mates">
+      <thead><tr><th>Locates</th><th>Concentric mate</th><th>Coincident mate</th></tr></thead>
+      <tbody>
+        <tr><td>Wound stator on the base hub</td><td class="mono">Concentric1 (Stator, coil)</td><td class="mono">Coincident1 (Stator, coil)</td></tr>
+        <tr><td>Shaft in the base</td><td class="mono">Concentric2 (Stator, 4.Axle)</td><td class="mono">Coincident2 (Stator, 4.Axle)</td></tr>
+        <tr><td>Circlip on the shaft</td><td class="mono">Concentric3 (4.Axle, Circlip)</td><td class="mono">Coincident4 (4.Axle, Circlip)</td></tr>
+        <tr><td>Bell on the shaft axis, axially from the base</td><td class="mono">Concentric4 (4.Axle, Bell)</td><td class="mono">Coincident5 (Stator, Bell)</td></tr>
+        <tr><td>Propeller on the shaft end</td><td class="mono">Concentric5 (4.Axle, Part1)</td><td class="mono">Coincident6 (4.Axle, Part1)</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="margin-top:1.4rem">Rotation about the shaft axis is left free, so SOLIDWORKS reports the assembly as under-defined and the rotor parts can still turn, for example in a motion study. Because every part references the same axis, the stator and the rotor stay concentric through one chain of mates.</p>
+  </section>
+
+  <section class="cad-sec" id="cad">
+    <header>
+      <p class="eyebrow">06 · CAD and modelling</p>
+      <h2>In SOLIDWORKS</h2>
+    </header>
+    <figure class="shot-ui"><a href="cad/bldc/sw_workspace-1456.jpg" title="Open full size"><img src="cad/bldc/sw_workspace-1456.jpg" srcset="cad/bldc/sw_workspace-1456.jpg 1456w" sizes="(max-width: 1180px) 92vw, 1100px" width="1456" height="819" alt="SOLIDWORKS window with the motor assembly, the wound stator feature tree and the list of ten mates" loading="lazy" decoding="async"></a><figcaption>The assembly in SOLIDWORKS 2026, with the wound stator's feature tree and all ten mates open.</figcaption></figure>
+    <ul>
+      <li><b>Revolve first, then detail.</b> The base and the bell start from a revolved profile, and the spinner is a revolved feature; windows, holes, chamfers and fillets come after.</li>
+      <li><b>Model once, pattern the rest.</b> One spoke window, one magnet, one bobbin and one coil are modelled and then patterned (×6, ×10, ×10), so a change to the seed feature updates every copy.</li>
+      <li><b>Sweeps and surfaces where they fit.</b> The winding turn is a sweep and the propeller blade is a surface thickened into a solid.</li>
+      <li><b>One file per part.</b> Six part files under one assembly, with appearances used to tell copper, coating, steel and aluminium apart.</li>
+    </ul>
+  </section>
+
+  <section class="cad-sec" id="views">
+    <header>
+      <p class="eyebrow">07 · Design documentation</p>
+      <h2>Technical views</h2>
+      <p>Orthographic and isometric views captured in SOLIDWORKS. Dimensions on the side elevation were measured on the model.</p>
+    </header>
+    <figure>
+      <div class="scroll-x"><div class="annot plate"><img src="cad/bldc/sw_front-2200.jpg" srcset="cad/bldc/sw_front-1300.jpg 1300w, cad/bldc/sw_front-2200.jpg 2200w" sizes="(max-width: 700px) 720px, (max-width: 1180px) 92vw, 1100px" width="2200" height="2024" alt="SOLIDWORKS side elevation of the motor with the shaft axis horizontal" loading="lazy" decoding="async"><svg viewBox="0 0 2592 2385" aria-hidden="true" preserveAspectRatio="none"><defs><marker id="ar" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="34" markerHeight="34" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 1.2 L10 5 L0 8.8 z" fill="#1d1d1b"/></marker></defs><path class="ext" d="M454 260 H166"/><path class="ext" d="M454 2025 H166"/><path class="dim" d="M190 260 V2025" marker-start="url(#ar)" marker-end="url(#ar)"/><rect class="dbg" x="159" y="1048" width="62" height="190"/><text class="dtx" x="190" y="1142" font-size="50" transform="rotate(-90 190 1142)" dy="18">Ø41.8</text><path class="ext" d="M462 2037 V2189"/><path class="ext" d="M1557 2037 V2189"/><path class="dim" d="M462 2165 H1557" marker-start="url(#ar)" marker-end="url(#ar)"/><rect class="dbg" x="925" y="2134" width="170" height="62"/><text class="dtx" x="1010" y="2183" font-size="50">25.9</text><path class="ext" d="M420 1239 V2339"/><path class="ext" d="M2446 1154 V2339"/><path class="dim" d="M420 2315 H2446" marker-start="url(#ar)" marker-end="url(#ar)"/><rect class="dbg" x="1348" y="2284" width="170" height="62"/><text class="dtx" x="1433" y="2333" font-size="50">48.0</text><path class="dim" d="M1763 741 V1054" marker-end="url(#ar)"/><text class="dtx" x="1763" y="703" font-size="45">Ø4.0 shaft</text></svg></div></div>
+      <p class="swipe-hint">Swipe sideways to see the full elevation.</p>
+      <figcaption>Side elevation, shaft axis horizontal. Dimensions in mm.</figcaption>
+    </figure>
+    <div class="views-2">
+      <figure><div class="plate"><img src="cad/bldc/sw_rear-1600.jpg" srcset="cad/bldc/sw_rear-900.jpg 900w, cad/bldc/sw_rear-1600.jpg 1600w" sizes="(max-width: 560px) 92vw, 540px" width="1600" height="1200" alt="SOLIDWORKS rear view of the motor" loading="lazy" decoding="async"></div><figcaption>Rear view: base windows, the four-hole pattern and the circlip on the shaft end.</figcaption></figure>
+      <figure><div class="plate"><img src="cad/bldc/sw_iso-1600.jpg" srcset="cad/bldc/sw_iso-900.jpg 900w, cad/bldc/sw_iso-1600.jpg 1600w" sizes="(max-width: 560px) 92vw, 540px" width="1600" height="1200" alt="SOLIDWORKS isometric view of the motor" loading="lazy" decoding="async"></div><figcaption>Isometric view.</figcaption></figure>
+    </div>
+    <h3 style="margin-top:2.2rem">Key dimensions</h3>
+    <div class="scroll">
+    <table class="specs">
+      <tbody>
+        <tr><th>Motor body diameter (bell and base)</th><td>41.8 mm</td></tr>
+        <tr><th>Motor body length (base rear face to bell front face)</th><td>25.9 mm</td></tr>
+        <tr><th>Overall length (shaft end to spinner tip)</th><td>48.0 mm</td></tr>
+        <tr><th>Shaft</th><td>Ø4.0 × 42.0 mm</td></tr>
+        <tr><th>Wound stator</th><td>10 teeth, Ø36.0 mm over the tips, Ø14.0 mm bore, 8.0 mm stack</td></tr>
+        <tr><th>Magnets</th><td>10 blocks, 8.0 mm long</td></tr>
+        <tr><th>Smallest radial gap, tooth tip to magnet face</th><td>≈ 0.6 mm</td></tr>
+        <tr><th>Rotor bell</th><td>1.0 mm wall, 18.5 mm long</td></tr>
+        <tr><th>Propeller</th><td>Ø40.0 mm, 6 blades</td></tr>
+        <tr><th>Circlip</th><td>Ø3.0 / Ø5.0 mm, 0.2 mm thick</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <p style="font-size:1rem;color:var(--ink-2)">Measured on the model geometry; the bell diameter was confirmed with the SOLIDWORKS Measure tool. These are model dimensions, not toleranced drawing values.</p>
+  </section>
+
+  <section class="cad-sec" id="details">
+    <header>
+      <p class="eyebrow">08 · Detail views</p>
+      <h2>Up close</h2>
+    </header>
+    <div class="views-2">
+      <figure><div class="plate"><img src="cad/bldc/detail_windings-1400.jpg" srcset="cad/bldc/detail_windings-800.jpg 800w, cad/bldc/detail_windings-1400.jpg 1400w" sizes="(max-width: 560px) 92vw, 540px" width="1400" height="1050" alt="Close-up of copper windings and green bobbins through a bell window" loading="lazy" decoding="async"></div><figcaption>Windings and bobbins seen through a spoke window of the bell.</figcaption></figure>
+      <figure><div class="plate"><img src="cad/bldc/detail_magnets-1400.jpg" srcset="cad/bldc/detail_magnets-800.jpg 800w, cad/bldc/detail_magnets-1400.jpg 1400w" sizes="(max-width: 560px) 92vw, 540px" width="1400" height="1050" alt="Inside of the rotor bell showing the magnet blocks, spoke windows and hub" loading="lazy" decoding="async"></div><figcaption>Inside the bell: magnet blocks on the inner wall, the spoke windows and the hub.</figcaption></figure>
+      <figure><div class="plate"><img src="cad/bldc/detail_rear-1400.jpg" srcset="cad/bldc/detail_rear-800.jpg 800w, cad/bldc/detail_rear-1400.jpg 1400w" sizes="(max-width: 560px) 92vw, 540px" width="1400" height="1050" alt="Rear of the stator base with the circlip on the shaft end" loading="lazy" decoding="async"></div><figcaption>Rear of the stator base, with the circlip on the shaft end.</figcaption></figure>
+      <figure><div class="plate"><img src="cad/bldc/detail_prop-1400.jpg" srcset="cad/bldc/detail_prop-800.jpg 800w, cad/bldc/detail_prop-1400.jpg 1400w" sizes="(max-width: 560px) 92vw, 540px" width="1400" height="1050" alt="Propeller hub and spinner on the front end of the shaft" loading="lazy" decoding="async"></div><figcaption>Propeller hub and spinner on the front end of the shaft.</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="cad-sec" id="considerations">
+    <header>
+      <p class="eyebrow">09 · Engineering considerations</p>
+      <h2>What the layout takes into account</h2>
+    </header>
+    <ul>
+      <li><b>One datum axis.</b> Stator, rotor, shaft and propeller are all located on the shaft axis, which is what keeps the stator and the magnets concentric.</li>
+      <li><b>Radial clearances.</b> The rotor must clear the stator everywhere: about 0.6 mm between tooth tips and magnets, and the copper held inside the tooth-tip diameter.</li>
+      <li><b>Axial stack.</b> The stator seats on the base hub, the bell is referenced axially from the base, and the circlip holds the shaft at the rear.</li>
+      <li><b>Mass and airflow.</b> Windows in the base and the bell take material out of both housings and leave the windings open to air. Whether the 1.0 mm bell wall is stiff enough, and how the magnets would be retained, are open questions for the next revision.</li>
+    </ul>
+  </section>
+
+  <section class="cad-sec" id="review">
+    <header>
+      <p class="eyebrow">10 · Design review</p>
+      <h2>What the next revision changes</h2>
+      <p>Checked against what a working motor needs, the model has these gaps:</p>
+    </header>
+    <div class="review">
+      <ol>
+        <li><b>Slot and pole count.</b> The model has 10 teeth and 10 magnets, which is not a workable three-phase combination: the tooth count needs to divide by three, and the tooth and magnet counts must differ. A 12-tooth, 14-magnet layout is a common working alternative.</li>
+        <li><b>Bearings.</b> No bearings are modelled; the Ø4.0 mm shaft runs line-to-line in the Ø4.0 mm hub bore. A working motor needs two bearing seats in the base hub, with the shaft fixed to the bell.</li>
+        <li><b>Running clearance.</b> The open rim of the bell meets the base face through a coincident mate. A rotating part needs an axial gap to the stationary base.</li>
+        <li><b>Constraints and data.</b> Lock the stator's rotation to the base, make the magnets separate parts, and assign materials so mass properties can be reported.</li>
+      </ol>
+    </div>
+  </section>
+
+  <nav class="pager" aria-label="More">
+    <a href="cad-models.html"><span>Back to</span>All CAD models</a>
+    <a href="projects.html" class="pager-all">Projects</a>
+    <a href="index.html" class="pager-next"><span>Back to</span>Home</a>
+  </nav>
+</div>
+</main>
+<footer class="foot">
+  <div class="inner">
+    <div>Contact Me: <a href="mailto:vinhupraveen@gmail.com">vinhupraveen@gmail.com</a><a href="https://www.linkedin.com/in/contactvinhu/">LinkedIn</a><a href="https://www.instagram.com/praveeen._._/">Instagram</a></div>
+    <small>© 2026 G. Vinhu Pprawin</small>
+  </div>
+</footer>
+<script>
+(function(){
+  var els = [].slice.call(document.querySelectorAll('.reveal'));
+  if (!els.length || location.hash) return;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!('IntersectionObserver' in window)) return;
+  els.forEach(function(el){ el.classList.add('pre'); });
+  function show(el){ el.classList.add('in'); }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){ if (e.isIntersecting) { show(e.target); io.unobserve(e.target); } });
+  }, { rootMargin: '0px 0px -6% 0px', threshold: 0.02 });
+  els.forEach(function(el){ io.observe(el); });
+  function sweep(){
+    els.forEach(function(el){
+      var r = el.getBoundingClientRect();
+      if (r.top < (window.innerHeight || 0) + 80) show(el);
+    });
+  }
+  window.addEventListener('scroll', sweep, { passive: true });
+  window.addEventListener('resize', sweep);
+  window.addEventListener('load', sweep);
+  setTimeout(function(){ els.forEach(show); }, 6000);
+})();
+</script>
+<script>
+if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+  document.querySelectorAll('video.autoplay').forEach(v => { v.play().catch(() => {}); });
+}
+</script>
+</body>
+</html>

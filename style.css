@@ -573,3 +573,194 @@ body { font-size: 1.06rem; }
   .menu svg { width: 18px; height: 18px; }
 }
 
+
+/* =====================================================================
+   CAD Models section
+   Index page (cad-models.html), per-model showcase pages (cad-*.html)
+   and the homepage teaser. Same type, colours and rhythm as the rest
+   of the site; light renders sit on a neutral "plate".
+   ===================================================================== */
+:root { --plate: #f0efea; --ink-2: #5b5b55; --hero-ink: #0b0b0c; }
+
+/* Nav: hide Experience (not the CAD link) on very small screens */
+@media (max-width: 560px) {
+  .menu .pages a:nth-child(3) { display: inline-flex; }
+  .menu .pages a[href$="#experience"] { display: none; }
+}
+
+.eyebrow { font-family: "Poppins", Arial, sans-serif; font-size: .8rem; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2); margin: 0 0 .7rem; }
+.plate { background: var(--plate); border-radius: 4px; overflow: hidden; }
+.plate img { width: 100%; height: auto; display: block; }
+.chips { display: flex; flex-wrap: wrap; gap: .4rem; margin: .8rem 0 0; padding: 0; list-style: none; }
+.chips li { font-family: "Poppins", Arial, sans-serif; font-size: .8rem !important; line-height: 1.3 !important; padding: .3rem .6rem; border: 1px solid #d8d6cf; border-radius: 999px; color: #2c2c28; background: #fff; margin: 0 !important; max-width: none !important; }
+.mono { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: .86em; }
+
+/* ---------- Index page ---------- */
+.cad-index { padding: clamp(2.5rem, 6vw, 5rem) 0 4rem; }
+.cad-index .inner, .cad-teaser .inner { max-width: min(1280px, 95vw); margin: 0 auto; padding-left: clamp(1.25rem, 4vw, 4rem); padding-right: clamp(1.25rem, 4vw, 4rem); }
+.cad-index .gallery-head { padding: 0; margin-bottom: clamp(2rem, 4vw, 3rem); }
+.cad-list { display: grid; gap: clamp(2rem, 4vw, 3rem); }
+.cad-card { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 0; text-decoration: none; color: inherit; background: #fff; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; transition: transform .35s ease, box-shadow .35s ease; }
+a.cad-card:hover { transform: translateY(-3px); box-shadow: 0 18px 40px -24px rgba(0,0,0,.35); }
+.cad-card .shot { background: var(--hero-ink); min-height: 100%; }
+.cad-card .shot img { width: 100%; height: 100%; object-fit: cover; display: block; aspect-ratio: 16 / 11; }
+.cad-card .body { padding: clamp(1.5rem, 3vw, 2.6rem); display: flex; flex-direction: column; }
+.cad-card h2, .cad-card h3 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.45rem, 2.2vw, 2rem); line-height: 1.12; letter-spacing: -0.01em; margin: 0 0 .8rem; }
+.cad-card p { font-family: var(--serif); font-size: 1.1rem; line-height: 1.6; color: #22221f; margin: 0 0 1rem; }
+.cad-card .chips { margin-top: auto; padding-top: .6rem; }
+.cad-card .go { font-weight: 600; margin-top: 1.2rem; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; }
+a.cad-card:hover .go { text-decoration-thickness: 2px; }
+.cad-note { margin-top: 2.5rem; color: var(--ink-2); font-size: .98rem; }
+@media (max-width: 860px) {
+  .cad-card { grid-template-columns: 1fr; }
+  .cad-card .shot img { aspect-ratio: 16 / 10; }
+}
+
+/* ---------- Homepage teaser ---------- */
+.cad-teaser { padding: clamp(2.6rem, 5vw, 4.2rem) 0; }
+.cad-teaser .head { display: flex; justify-content: space-between; align-items: baseline; gap: 1rem; flex-wrap: wrap; margin-bottom: 1.8rem; }
+.cad-teaser .head h2 { margin: 0; }
+.cad-teaser .head a { font-weight: 600; text-underline-offset: 5px; }
+
+/* ---------- Showcase page: hero band ---------- */
+.cad-hero { background: var(--hero-ink); color: #fff; padding-top: clamp(1.6rem, 3.5vw, 3rem); }
+.cad-hero .inner { max-width: min(1280px, 95vw); margin: 0 auto; padding-left: clamp(1.25rem, 4vw, 4rem); padding-right: clamp(1.25rem, 4vw, 4rem); }
+.crumbs { font-family: "Poppins", Arial, sans-serif; font-size: .88rem; color: #9b9b96; margin: 0 0 1.4rem; }
+.crumbs a { color: #d6d6d0; text-underline-offset: 4px; }
+.crumbs span { margin: 0 .45rem; color: #55554f; }
+.cad-hero .eyebrow { color: #a9a9a2; }
+.cad-hero h1 { font-family: var(--serif); font-weight: 500; font-size: clamp(2rem, 4.4vw, 3.7rem); line-height: 1.05; letter-spacing: -0.015em; margin: 0 0 1rem; max-width: 22ch; }
+.cad-hero .lead { font-family: var(--serif); font-size: clamp(1.1rem, 1.5vw, 1.3rem); line-height: 1.6; color: #d4d4ce; max-width: 62ch; margin: 0; }
+.cad-hero .stage { margin: clamp(1rem, 2.5vw, 2rem) auto 0; max-width: 1500px; }
+.cad-hero .stage img { width: 100%; height: auto; display: block; }
+.cad-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0; margin: 0; border-top: 1px solid #26262a; }
+.cad-facts div { padding: 1.3rem 1.2rem 1.6rem 0; border-right: 1px solid #26262a; }
+.cad-facts div + div { padding-left: 1.2rem; }
+.cad-facts div:last-child { border-right: 0; }
+.cad-facts dt { font-family: var(--serif); font-size: clamp(1.25rem, 2vw, 1.7rem); font-weight: 500; letter-spacing: -0.01em; line-height: 1.15; }
+.cad-facts dd { margin: .35rem 0 0; font-family: "Poppins", Arial, sans-serif; color: #a3a39c; font-size: .9rem; line-height: 1.45; }
+@media (max-width: 900px) {
+  .cad-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .cad-facts div:nth-child(2) { border-right: 0; }
+  .cad-facts div:nth-child(3) { padding-left: 0; }
+  .cad-facts div:nth-child(n+3) { border-top: 1px solid #26262a; }
+}
+
+/* ---------- Showcase page: body ---------- */
+.cad-body { max-width: min(1180px, 95vw); margin: 0 auto; padding: clamp(2rem, 4vw, 3.5rem) clamp(1.25rem, 4vw, 4rem) 4rem; }
+.cad-body .meta { margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+.cad-sec { margin: 0 0 clamp(3.5rem, 7vw, 5.5rem); scroll-margin-top: 90px; }
+.cad-sec > header { max-width: 760px; margin-bottom: 1.6rem; }
+.cad-sec h2 { font-family: var(--serif); font-weight: 500; font-size: clamp(1.6rem, 2.6vw, 2.3rem); letter-spacing: -0.01em; line-height: 1.1; margin: 0 0 .9rem; }
+.cad-sec h3 { font-family: var(--serif); font-weight: 600; font-size: 1.24rem; margin: 0 0 .4rem; }
+.cad-sec p, .cad-sec li { font-family: var(--serif); font-size: 1.16rem; line-height: 1.68; color: #16160f; max-width: 72ch; }
+.cad-sec ul { padding-left: 1.2rem; }
+.cad-sec li { margin-bottom: .45rem; }
+.cad-sec figure { margin: 1.6rem 0; }
+.cad-sec figcaption { font-family: "Poppins", Arial, sans-serif; font-size: .92rem; color: var(--ink-2); margin-top: .6rem; line-height: 1.5; }
+.lede-2 { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); }
+@media (max-width: 860px) { .lede-2 { grid-template-columns: 1fr; } }
+
+/* Annotated figures (exploded view, dimensioned elevation) */
+.annot { position: relative; }
+.annot svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; overflow: visible; }
+.annot .ldr { stroke: #1d1d1b; stroke-width: 2.4; fill: none; }
+.annot .ball { fill: #111; }
+.annot .num { fill: #fff; font-family: "Poppins", Arial, sans-serif; font-weight: 600; text-anchor: middle; dominant-baseline: central; }
+.annot .dim { stroke: #1d1d1b; stroke-width: 2.2; fill: none; }
+.annot .ext { stroke: #1d1d1b; stroke-width: 1.4; stroke-dasharray: 10 8; fill: none; opacity: .7; }
+.annot .dtx { fill: #111; font-family: "Poppins", Arial, sans-serif; font-weight: 600; text-anchor: middle; }
+.annot .dbg { fill: var(--plate); }
+.scroll-x { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.scroll-x > .annot { min-width: 0; }
+.swipe-hint { display: none; font-family: "Poppins", Arial, sans-serif; font-size: .84rem; color: var(--ink-2); margin: .4rem 0 0; }
+@media (max-width: 700px) {
+  .scroll-x > .annot { min-width: 720px; }
+  .swipe-hint { display: block; }
+}
+
+/* Parts list */
+.bom { width: 100%; border-collapse: collapse; margin: 1.2rem 0 0; font-family: "Poppins", Arial, sans-serif; font-size: .98rem; }
+.bom th, .bom td { text-align: left; padding: .75rem .9rem .75rem 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+.bom thead th { font-weight: 600; font-size: .84rem; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-2); border-bottom: 1px solid #cfcdc6; }
+.bom td:first-child { width: 2.6rem; }
+.bom .n { display: inline-flex; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: #111; color: #fff; font-weight: 600; font-size: .85rem; align-items: center; justify-content: center; }
+.bom .mono { color: #3b3b36; }
+@media (max-width: 700px) { .bom .hide-sm { display: none; } }
+
+/* Components */
+.parts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.4rem, 3vw, 2.4rem); }
+.part { background: #fff; border: 1px solid var(--line); border-radius: 4px; overflow: hidden; display: flex; flex-direction: column; }
+.part .plate { border-radius: 0; }
+.part .txt { padding: 1.3rem 1.4rem 1.5rem; display: flex; flex-direction: column; flex: 1; }
+.part .file { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; font-size: .82rem; color: var(--ink-2); margin: 0 0 .7rem; }
+.part h3 { display: flex; align-items: center; gap: .6rem; }
+.part h3 .n { display: inline-flex; flex: none; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: #111; color: #fff; font-family: "Poppins", Arial, sans-serif; font-weight: 600; font-size: .85rem; align-items: center; justify-content: center; }
+.part p { font-size: 1.06rem !important; line-height: 1.6 !important; margin-bottom: .2rem; }
+.part .chips { margin-top: auto; padding-top: .9rem; }
+@media (max-width: 760px) { .parts { grid-template-columns: 1fr; } }
+
+/* Galleries of views */
+.views-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
+.views-2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.2rem; }
+.views-3 figure, .views-2 figure { margin: 0; }
+@media (max-width: 860px) { .views-3 { grid-template-columns: 1fr 1fr; } .views-3 figure:first-child { grid-column: 1 / -1; } }
+@media (max-width: 560px) { .views-3, .views-2 { grid-template-columns: 1fr; } }
+.shot-ui img { border: 1px solid #d9d7d0; border-radius: 4px; }
+
+/* Two-column text + figure */
+.split { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
+.split figure { margin: 0; }
+@media (max-width: 900px) { .split { grid-template-columns: 1fr; } }
+
+/* Data tables in this section */
+.cad-sec .specs { font-family: "Poppins", Arial, sans-serif; font-size: .98rem; }
+.cad-sec .specs th { width: 46%; font-weight: 500; color: #2a2a26; }
+.cad-sec .specs td { font-variant-numeric: tabular-nums; }
+
+/* Review callout */
+.review { border-left: 3px solid #111; background: #fff; padding: clamp(1.2rem, 3vw, 2rem) clamp(1.2rem, 3vw, 2.2rem); border-radius: 0 4px 4px 0; }
+.review ol { margin: 0; padding-left: 1.3rem; }
+.review li { margin-bottom: .8rem; }
+.review li b { font-family: "Poppins", Arial, sans-serif; font-weight: 600; font-size: 1rem; }
+.cad-teaser { border-bottom: 1px solid var(--line); }
+.cad-sec video { width: 100%; height: auto; display: block; background: var(--plate); border-radius: 4px; }
+/* Phone header with the extra CAD Models link: tighter spacing so the row never overflows */
+@media (max-width: 700px) {
+  .menu { gap: .7rem; }
+  .menu .pages, .menu .icons { gap: .78rem; }
+  .menu a { font-size: .9rem; }
+  .menu svg { width: 17px; height: 17px; }
+}
+@media (max-width: 374px) {
+  .menu .icons { display: none; }
+}
+/* CAD showcase: keep UI labels in the sans face inside serif sections */
+.cad-sec .eyebrow { font-family: "Poppins", Arial, sans-serif; font-size: .8rem; line-height: 1.4; max-width: none; color: var(--ink-2); margin: 0 0 .7rem; }
+.cad-sec .chips { padding-left: 0; }
+.cad-sec .chips li { font-family: "Poppins", Arial, sans-serif; }
+.cad-sec .cap { font-family: "Poppins", Arial, sans-serif; font-size: .92rem; line-height: 1.5; color: var(--ink-2); }
+.bom.mates td:first-child { width: 34%; }
+.bom.mates td.mono { white-space: nowrap; }
+.cad-hero h1 { max-width: 25ch; }
+@media (max-width: 700px) { .bom.mates td.mono { white-space: normal; } }
+.cad-sec .swipe-hint { font-family: "Poppins", Arial, sans-serif; font-size: .84rem; color: var(--ink-2); }
+.cad-hero .stage picture, .cad-hero .stage img { display: block; width: 100%; height: auto; }
+.cad-card .eyebrow { font-family: "Poppins", Arial, sans-serif; font-size: .8rem; color: var(--ink-2); margin-bottom: .7rem; }
+.cad-card .shot { display: flex; align-items: center; justify-content: center; }
+.cad-card .shot img { height: auto; aspect-ratio: auto; object-fit: contain; }
+.cad-card .shot img { max-height: 560px; width: auto; max-width: 100%; }
+/* Showcase hero: text and render side by side on wide screens */
+.cad-hero .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 4rem); align-items: center; padding-bottom: clamp(1rem, 2.5vw, 2rem); }
+.cad-hero .stage { margin: 0; max-width: none; display: flex; justify-content: center; }
+.cad-hero .stage img { width: 100%; max-width: 680px; max-height: calc(100vh - 170px); object-fit: contain; }
+.cad-hero .jump { display: flex; flex-wrap: wrap; gap: .5rem 1.4rem; margin: 1.6rem 0 0; font-family: "Poppins", Arial, sans-serif; font-size: .92rem; }
+.cad-hero .jump a { color: #fff; text-underline-offset: 5px; text-decoration-color: #66665f; }
+.cad-hero .jump a:hover { text-decoration-color: #fff; }
+@media (max-width: 1000px) {
+  .cad-hero .hero-grid { grid-template-columns: 1fr; }
+  .cad-hero .stage img { max-height: 70vh; width: auto; max-width: 100%; }
+}
+/* Nav labels never break inside a link; social icons drop on narrow phones (they're in the footer) */
+.menu a { white-space: nowrap; }
+@media (max-width: 430px) { .menu .icons { display: none; } }
