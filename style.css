@@ -764,3 +764,6 @@ a.cad-card:hover .go { text-decoration-thickness: 2px; }
 /* Nav labels never break inside a link; social icons drop on narrow phones (they're in the footer) */
 .menu a { white-space: nowrap; }
 @media (max-width: 430px) { .menu .icons { display: none; } }
+
+/* Hero image on a light plate (SOLIDWORKS captures) */
+.cad-hero .stage.on-plate img { border-radius: 4px; background: var(--plate); }
